@@ -1,0 +1,12 @@
+23:49:11.481 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\BHAVESH\eclipse-workspace\demoOpenCart121\Master.xml"
+23:49:11.900 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\BHAVESH\eclipse-workspace\demoOpenCart121\Master.xml
+
+23:49:15.618 [main] INFO  testCases.TC002_LoginTest - Test TC002 is started
+23:49:18.892 [main] INFO  testCases.TC002_LoginTest - TC002 finisher
+23:56:28.765 [main] INFO  testCases.TC002_LoginTest - Test TC002 is started
+23:56:31.421 [main] INFO  testCases.TC002_LoginTest - TC002 finisher
+00:21:59.631 [main] INFO  testCases.TC002_LoginTest - Test TC002 is started
+00:22:02.129 [main] INFO  testCases.TC002_LoginTest - TC002 finisher
+00:33:21.458 [main] INFO  testCases.TC002_LoginTest - Test TC002 is started
+00:33:24.219 [main] INFO  testCases.TC002_LoginTest - TC002 finisher

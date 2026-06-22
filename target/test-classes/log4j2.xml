@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<Configuration status="INFO">
+
+<Properties>
+I	<Property name="basePath">./logs</Property>
+</Properties>
+
+
+<!-- Appenders are where to generate logs(console?log)-->
+	 <Appenders>
+		<Console name="Console" target="SYSTEM_OUT">
+		<!-- console = Sends logs directly to the terminal (System.out or System.err).-->
+			<PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} %msg%n"/>
+		</Console>
+		
+	<RollingFile name="File" fileName="${basePath}/automation.log" filePattern="${basePath}/automation-%d{yyyy-MM--dd}.log">
+	<!-- Writes logs to a file. Crucially, a rolling file automatically archives old logs (e.g., zipping them up when they hit 10 MB or when a new day starts) so your server's hard drive doesn't fill up and crash.-->
+		<PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
+		<SizeBasedTriggeringPolicy size="5000" />
+	</RollingFile>
+	
+	</Appenders>
+
+
+<!-- Loggers are what type of logs generate (All < Trace < Debug < Info < Warn < Error < Fatel < off -->
+	<Loggers>
+		  <Root level="Debug"><!-- Here you can use multiple log levels All< Trace < Debug < Info < Warn < Error < Fatel < off -->
+		  <!-- <AppenderRef ref="Console"/> -->
+		  <AppenderRef ref="File"/>
+		</Root>
+	</Loggers>
+	
+</Configuration>
