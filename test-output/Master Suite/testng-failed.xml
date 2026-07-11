@@ -7,26 +7,14 @@
   <test thread-count="5" name="Test(failed)">
     <parameter name="os" value="Windows"/>
     <parameter name="browser" value="chrome"/>
-    <groups>
-      <run>
-        <include name="Master"/>
-      </run>
-    </groups>
     <classes>
-      <class name="testCases.TC002_LoginTest">
+      <class name="testCases.TC004_ProductSearch">
         <methods>
-          <include name="setup"/>
-          <include name="loginTest"/>
-          <include name="exitTest"/>
-        </methods>
-      </class> <!-- testCases.TC002_LoginTest -->
-      <class name="testCases.TC001_RegistrationPage">
-        <methods>
-          <include name="verify_registration_DynamicData"/>
+          <include name="verify_productSearch"/>
           <include name="setup"/>
           <include name="exitTest"/>
         </methods>
-      </class> <!-- testCases.TC001_RegistrationPage -->
+      </class> <!-- testCases.TC004_ProductSearch -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Master Suite] -->

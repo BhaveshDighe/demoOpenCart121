@@ -24,6 +24,12 @@ public class HomePage extends BasePage{
 	@FindBy(xpath="//a[normalize-space()='Login']")
 	WebElement lnkLogin;
 	
+	@FindBy(xpath="//input[@placeholder='Search']")
+	WebElement txtsearchBox;
+	
+	@FindBy(xpath="//span[@class='input-group-btn']")
+	WebElement searchButton;
+	
 	public void clickMyAccount()
 	{
 		lnkmyaccount.click();
@@ -37,5 +43,15 @@ public class HomePage extends BasePage{
 	public void clickLogin()
 	{
 		lnkLogin.click();
+	}
+	
+	public void enterProductName(String Pname)
+	{
+		txtsearchBox.sendKeys(Pname);
+	}
+	
+	public void clickSearch()
+	{
+		searchButton.click();	
 	}
 }
